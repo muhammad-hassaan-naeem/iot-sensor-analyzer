@@ -59,7 +59,7 @@ Simulates a **4-node smart building** with 6 sensor types, then applies ML to de
 ╔═══════════════════════════════════════════════════════════════╗
 ║               IoT Sensor Data Analyzer                        ║
 ║          Muhammad Hassaan Naeem — SCAT Lab Engineer           ║
-║        Targeting MSc IoT @ University of Salerno             ║
+║        Targeting MSc IoT @ University of Salerno              ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ✅ Generated 11,520 sensor readings (4 nodes · 30 days · 15min)
